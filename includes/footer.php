@@ -63,6 +63,9 @@
             <a href="#">
                 <img class="w-auto" src="<?php echo  $full_url; ?>/assets/images/<?php echo ($page === 'bigh-aug-27-a') ? 'logo-footer-bigh-aug-27-a.svg' : 'logo-footer.svg'; ?>" alt="Newhydrogen">
             </a>
+            <?php if (($page ?? '') === 'home' && ($path ?? '') === '') : ?>
+            <a href="/changelog/" class="text-white text-base" style="text-decoration: underline;">Changelog</a>
+            <?php endif; ?>
             <p class="text-white text-lg">
             © 2026 NewHydrogen, Inc.</p>
         </div>

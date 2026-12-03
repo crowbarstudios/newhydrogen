@@ -38,6 +38,7 @@ $videoCategories = ['news-commentary', 'ceo-podcast', 'short-videos'];
 
 if (strpos($requestUri, 'single-news.php') !== false && isset($_GET['id'])) {
     include __DIR__ . '/../pages/single-news.php';
+    include __DIR__ . '/footer.php';
     exit;
 }
 

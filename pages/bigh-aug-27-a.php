@@ -1732,7 +1732,7 @@ $recentNewsItems = array_slice($news, !empty($isSep2HomeBullets) ? 1 : 0, 4);
     </div>
     <?php endif; ?>
     <h1 class="max-w-[1120px] text-center text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-white">
-        Using Heat and Water to Produce
+        Using <?= $isPrimaryHomepage ? 'Water and Heat' : 'Heat and Water' ?> to Produce
         <br class="hidden sm:block">
         <?php if (!empty($bighHeadlineCompact)) : ?>
             <?= htmlspecialchars($bighHeadlineScaleWord ?? 'Massive', ENT_QUOTES, 'UTF-8') ?>
@@ -1782,20 +1782,30 @@ $recentNewsItems = array_slice($news, !empty($isSep2HomeBullets) ? 1 : 0, 4);
 
 <?php if ($isPrimaryHomepage) : ?>
 <style>
-    .bigh-news-section--homepage {
-        grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-        gap: 40px;
-        padding: 30px 42px;
+    .bigh-replacement-banner:not(.bigh-coming-soon-red-banner) h1 {
+        font-size: calc(clamp(2rem, 4.3vw, 4.5rem) * 1.07);
     }
-    .bigh-news-section--homepage .bigh-video-column { gap: 16px; }
-    .bigh-news-section--homepage .bigh-explainer-play { width: 72px; height: 72px; }
+    .bigh-news-section--homepage {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+        align-items: start;
+        gap: 28px;
+        padding: 30px;
+    }
+    .bigh-news-section--homepage .bigh-video-column { align-self: start; gap: 12px; }
+    .bigh-news-section--homepage .bigh-explainer-video { width: 72%; }
+    .bigh-news-section--homepage .bigh-video-label { font-size: 16.2px; }
+    .bigh-news-section--homepage .bigh-explainer-play { width: 68.4px; height: 68.4px; }
     .bigh-home-news-card {
         position: relative;
         overflow: hidden;
-        width: 80%;
-        padding: 22px;
+        width: 72%;
+        margin-top: 8px;
+        padding: clamp(.9rem, 1.872vw, 1.44rem);
+        border: 1px solid #dfe7e3;
         border-radius: 22px;
-        background: radial-gradient(ellipse at bottom right, #eaf8ef, transparent 65%), #fff;
+        background: url('/assets/images/h-icon.png') right -2rem bottom -2.8rem / 9.6rem auto no-repeat,
+            linear-gradient(145deg, #fff 15%, #f1faf4 100%);
+        box-shadow: 0 14px 30px rgba(9, 17, 19, .06);
         color: #091113;
         box-sizing: border-box;
         text-align: left;
@@ -1808,30 +1818,48 @@ $recentNewsItems = array_slice($news, !empty($isSep2HomeBullets) ? 1 : 0, 4);
         background: #12B34F;
     }
     .bigh-home-news-card .bigh-home-news-badge {
-        margin: 0 0 12px;
-        color: #e4002b;
-        font-size: 13px;
+        margin: 0 0 .875rem;
+        color: #e0122d;
+        font-size: .875rem;
+        line-height: 1.2;
         font-weight: 800;
-        letter-spacing: 1.2px;
+        letter-spacing: .09em;
+        text-transform: uppercase;
     }
-    .bigh-home-news-card h3 { margin: 0 0 20px; font-size: 22px; font-weight: 800; line-height: 1.2; }
+    .bigh-home-news-card h3 {
+        max-width: 27ch;
+        margin: 0;
+        font-size: clamp(1rem, 1.548vw, 1.44rem);
+        font-weight: 700;
+        line-height: 1.18;
+        letter-spacing: -.025em;
+        text-wrap: pretty;
+    }
     .bigh-home-news-card a {
-        display: inline-block;
-        padding: 10px 22px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        margin-top: 1.25rem;
+        padding: .625rem 1.375rem;
         border-radius: 999px;
-        background: #e4002b;
+        background: #e0122d;
         color: #fff;
-        font-size: 15px;
+        font-size: 1rem;
         font-weight: 700;
         text-decoration: none;
     }
-    .bigh-home-news-card a:hover { background: #bd0024; }
+    .bigh-home-news-card a:hover { background: #c90021; }
+    .bigh-home-news-card a:focus-visible { outline: 2px solid #0e2b38; outline-offset: 4px; }
     @media (max-width: 767px) {
-        .bigh-news-section--homepage { grid-template-columns: 1fr; padding: 30px 18px; gap: 28px; }
-        .bigh-news-section--homepage .bigh-news-panel { order: 0; padding: 0; }
-        .bigh-news-section--homepage .bigh-video-column { order: 1; padding: 0; }
+        .bigh-replacement-banner:not(.bigh-coming-soon-red-banner) h1 {
+            font-size: calc(clamp(1.8rem, 7.2vw, 2.4rem) * 1.07);
+        }
+        .bigh-news-section--homepage { grid-template-columns: 1fr; padding: 14px; gap: 28px; }
+        .bigh-news-section--homepage .bigh-news-panel { order: 2; padding: 8px 4px 8px 0; }
+        .bigh-news-section--homepage .bigh-video-column { order: 1; padding: 48px 0; }
         .bigh-news-section--homepage .bigh-explainer-video,
-        .bigh-news-section--homepage .bigh-home-news-card { width: 100%; max-width: 420px; }
+        .bigh-news-section--homepage .bigh-home-news-card { width: 72%; }
     }
 </style>
 <?php endif; ?>
@@ -1887,7 +1915,7 @@ $recentNewsItems = array_slice($news, !empty($isSep2HomeBullets) ? 1 : 0, 4);
         </a>
         <?php if ($isPrimaryHomepage) : ?>
         <article class="bigh-home-news-card">
-            <p class="bigh-home-news-badge">BREAKING NEWS</p>
+            <p class="bigh-home-news-badge">Breaking News</p>
             <h3>NewHydrogen Completes Construction of Its ThermoLoop® Engineering Test Unit</h3>
             <a href="/single-news.php?id=108">Read More</a>
         </article>
@@ -1916,7 +1944,7 @@ $recentNewsItems = array_slice($news, !empty($isSep2HomeBullets) ? 1 : 0, 4);
                 <p>Critical industries like agriculture, refining, and steelmaking demand vast amounts of hydrogen every day, with total demand projected to jump 50% by 2030. Demand is not the problem. The real hydrogen crisis is supply: over 98% of today&apos;s hydrogen is still produced using fossil fuels.</p>
             </article>
             <article class="bigh-sep19-feature-card">
-                <h3>Heat + Water = Industrial Scale Production</h3>
+                <h3><?= $isPrimaryHomepage ? 'Water + Heat' : 'Heat + Water' ?> = Industrial Scale Production</h3>
                 <p>ThermoLoop<sup class="bigh-trademark">®</sup> converts water directly into hydrogen using heat. Covering 71% of the planet, water provides a vast, reliable feedstock alternative to scarce natural gas in Europe, Asia and many other parts of the world. Using abundantly available local water eliminates costly fuel imports and secures energy independence.</p>
             </article>
             <article class="bigh-sep19-feature-card">
@@ -1963,7 +1991,7 @@ $recentNewsItems = array_slice($news, !empty($isSep2HomeBullets) ? 1 : 0, 4);
         <div class="max-w-[910px] mx-auto relative z-10">
             <?php if (!empty($bighMissionIndustrialScalePhrase)) : ?>
                 <h3 class="text-center md:text-[42px] text-4xl" style="text-wrap: balance;">
-                    Our mission is to <?= !empty($bighMissionUseHeatAndWaterCopy) ? 'use heat and water to produce' : 'help produce' ?> <span style="white-space: nowrap;">industrial-scale</span> <span class="bigh-brand-green">clean hydrogen</span>, and <?php if (!empty($bighMissionHelpUsherCopy)) : ?>help <?php endif; ?>usher in the <span class="text-black">clean hydrogen</span> economy that Goldman Sachs estimated to be worth <span class="text-black">$12 trillion</span>.
+                    Our mission is to <?= $isPrimaryHomepage ? 'use Water and Heat to produce' : (!empty($bighMissionUseHeatAndWaterCopy) ? 'use heat and water to produce' : 'help produce') ?> <span style="white-space: nowrap;">industrial-scale</span> <span class="bigh-brand-green">clean hydrogen</span>, and <?php if (!empty($bighMissionHelpUsherCopy)) : ?>help <?php endif; ?>usher in the <span class="text-black">clean hydrogen</span> economy that Goldman Sachs estimated to be worth <span class="text-black">$12 trillion</span>.
                 </h3>
             <?php else : ?>
                 <h3 class="text-left md:text-[42px] text-4xl">

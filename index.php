@@ -50,6 +50,13 @@ $requestUri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 $path = trim(str_replace($basePath, '', $requestUri), '/');
 $page = $path === '' ? 'home' : $path;
 
+// The imported release history has its own compact header and no signup form.
+if ($page === 'changelog') {
+    include __DIR__ . '/pages/changelog.php';
+    ob_end_flush();
+    exit;
+}
+
 // Only the staging primary homepage uses the new confirmed-save registration.
 $captchaFreeHomepage = $path === '';
 if ($captchaFreeHomepage || $page === 'thank-you') {

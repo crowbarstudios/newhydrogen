@@ -9,24 +9,21 @@
                     <span style="white-space: nowrap;">Industrial-scale</span> <span style="color: #12b34f;">Clean Hydrogen</span>
                 </h1>
                 <p class="text-xl lg:text-[26px] font-normal">
-                    <span class="font-bold">NewHydrogen is developing ThermoLoop®</span> – a breakthrough technology that uses water and heat to produce industrial-scale clean hydrogen.
+                    <span class="font-bold">NewHydrogen is developing ThermoLoop®</span>, a breakthrough technology that uses water and heat to produce industrial-scale clean hydrogen.
                 </p>
             </div>
             <div class="md:max-w-[600px] md:ml-auto mt-6 md:mt-0">
                 <p class="text-lg lg:text-xl mb-5">
-                Hydrogen is important to modern life, and we can't live without it. Hydrogen is the key ingredient in making fertilizers needed to grow food for the world. It is also used for transportation, refining oil and making steel, glass, pharmaceuticals and more.
+                Essential to modern life, hydrogen is the key ingredient in making fertilizers needed to grow food for the world. It is also used for transportation, refining oil and making steel, glass, pharmaceuticals and more.
                 </p>
                 <p class="text-lg lg:text-xl mb-5">
-                Nearly all the hydrogen today is made from hydrocarbons like coal, oil, and natural gas, which are dirty and limited resources. Water, on the other hand, is an abundant and renewable worldwide resource.
+                Nearly all the hydrogen today is made from hydrocarbons like coal, oil, and natural gas, which are limited resources. Water, on the other hand, is an abundant and renewable worldwide resource.
                 </p>
                 <p class="text-lg lg:text-xl mb-5">
-                Currently, the most common method of making clean hydrogen is to split water into oxygen and hydrogen with an electrolyzer, a very expensive process.
+                ThermoLoop® is designed to use high-temperature heat from nuclear, industrial, concentrated solar or electric sources to make clean hydrogen from water, at the scale of the world’s largest hydrogen plants.
                 </p>
                 <p class="text-lg lg:text-xl mb-5">
-                By using heat directly, we can dramatically reduce the use of expensive electricity, and a massive source of inexpensive heat can be obtained from current and future power plants, especially small modular nuclear reactors.
-                </p>
-                <p class="text-lg lg:text-xl mb-5">
-                Working with a world class research team at UC Santa Barbara, our goal is to help usher in the clean hydrogen economy that Goldman Sachs estimated to have a future market value of $12 trillion.
+                Working with a research team at UC Santa Barbara, our goal is to help usher in the clean hydrogen economy that Goldman Sachs estimated to have a future market value of about $12 trillion.
                 </p>
             </div>
         </div>

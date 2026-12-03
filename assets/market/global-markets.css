@@ -1,0 +1,29 @@
+.market-profiles {
+    color: #141210;
+    font-family: "IBM Plex Sans", system-ui, sans-serif;
+}
+
+.market-profiles a { color: #00924f; }
+.market-profiles a:hover { color: #007a42; }
+
+.market-profiles [id] {
+    scroll-margin-top: var(--market-header-offset, 180px) !important;
+}
+
+.market-profiles summary::-webkit-details-marker { display: none; }
+.market-profiles summary:hover > span h2,
+.market-profiles summary:hover > span h3 { color: #00924f; }
+
+.market-profiles .rg-chev,
+.market-profiles .mk-chev { transition: transform .2s; }
+
+.market-profiles details[open] > summary > .rg-chev,
+.market-profiles details[open] > summary > .mk-chev { transform: rotate(45deg); }
+
+.market-profiles .hot { cursor: pointer; }
+.market-profiles .hot:focus-visible { box-shadow: 0 0 0 3px rgba(0, 146, 79, .55); }
+
+@media (max-width: 700px) {
+    .market-profiles .m-h1 { font-size: 34px !important; }
+    .market-profiles .mk-foot { grid-template-columns: 1fr !important; }
+}
