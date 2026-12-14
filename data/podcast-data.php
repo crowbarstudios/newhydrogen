@@ -2,6 +2,29 @@
 <?php
 $videos = [
     [
+        'title' => "December 14, 2026 - NewHydrogen News Commentary",
+        'videoID' => "j9YpBugVOUc",
+        'date' => "",
+        'category' => "news-commentary",
+        'slug' => "december-14-2026-newhydrogen-news-commentary",
+        "display" => true,
+        'transcript' => <<<'TRANSCRIPT'
+<p>AI is hungry for power, and Europe’s data centers are lining up for grid connections. A new guide shows how hydrogen can keep them all running. Hi, I’m Steve Hill, CEO of NewHydrogen. That story and more in just a minute.</p>
+<p>At NewHydrogen, our mission is simple — to produce cheap, clean hydrogen at industrial scale. If you’d like to follow our progress, please visit us at newhydrogen.com.</p>
+<p>Now to the news. First up, a pipeline under the Mediterranean. Engineering firm Wood has won the design contract for a subsea hydrogen pipeline running about 300 kilometers from Barcelona to Marseille. Gas grid operators in Spain and France are behind it, and it’s the undersea link in a larger network to move hydrogen from Spain and Portugal into the rest of Europe.</p>
+<p>When it’s built, the pipeline could carry up to 2 million tons of hydrogen a year. Commercial operation is targeted for 2032. You don’t lay pipe on the seabed for a fuel you expect to fade away.</p>
+<p>Next, down on the farm, a British company has converted its first Fendt tractor to run on hydrogen. It’s a dual-fuel system, so hydrogen goes into the engine alongside diesel and can supply up to 40% of the fuel. The company says it can cut CO₂ emissions by up to 10 tons per year. Farmers don’t have to buy a whole new machine. They can keep the tractor they know and start using hydrogen now.</p>
+<p>And now, our headline story. Hydrogen Europe and the Net Zero Innovation Hub for Data Centers have published a practical guide for the data center industry. It was presented at European Hydrogen Week.</p>
+<p>The main idea is to plan data centers and hydrogen infrastructure together in what they call digital energy hubs. Each one works as a local microgrid, providing backup power and helping balance the grid, which could shorten the wait for a connection.</p>
+<p>In April, the hub and engine maker INNIO ran a 3-megawatt test of backup power using 100% hydrogen and real data center load profiles. Microsoft and Google were among the technical observers.</p>
+<p>As the hub’s CEO, Alberto Ravagni, put it, the technologies that convert hydrogen to power already work at megawatt scale. The guide says the biggest barriers are now infrastructure and policy, not technology. Data centers aren’t bound by Europe’s hydrogen quotas, so they’re free to choose whatever clean hydrogen makes the most sense on cost.</p>
+<p>From subsea pipelines to tractors and the data centers behind AI, demand is taking shape. What it really needs is a steady supply of affordable, clean hydrogen. And that’s where NewHydrogen comes in.</p>
+<p>At NewHydrogen, our patent-pending ThermoLoop technology is being designed to use the simple and abundant feedstock of water alongside high-temperature heat sources like nuclear, concentrated solar, or industrial waste heat to produce clean hydrogen at industrial scale.</p>
+<p>To learn more, head over to newhydrogen.com, watch our short explainer video, and sign up for our newsletter. NewHydrogen is a publicly traded company trading under the symbol NEWH.</p>
+<p>Thanks for watching, and we’ll see you again next week.</p>
+TRANSCRIPT,
+    ],
+    [
         'title' => "December 7, 2026 - NewHydrogen News Commentary",
         'videoID' => "HcaQwZQz16c",
         'date' => "",
