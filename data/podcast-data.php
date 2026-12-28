@@ -27,6 +27,32 @@ $videos = [
 TRANSCRIPT,
     ],
     [
+        'title' => "December 21, 2026 - NewHydrogen News Commentary",
+        'videoID' => "p8CVxfj2T-c",
+        'date' => "",
+        'category' => "news-commentary",
+        'slug' => "december-21-2026-newhydrogen-news-commentary",
+        "display" => true,
+        'transcript' => <<<'TRANSCRIPT'
+<p>Imagine powering up your yacht at sea in complete silence. No roaring diesel generator, no exhaust. That’s what a new European partnership is bringing to the open water, turning hydrogen into a complete onboard power system.</p>
+<p>Hi, I’m Steve Hill, CEO of NewHydrogen. That story and more in just a minute.</p>
+<p>At NewHydrogen, our mission is simple: to produce industrial-scale, cheap, clean hydrogen. If you’d like to follow our progress, please visit us at newhydrogen.com.</p>
+<p>Now to the news. First up, heavy-duty trucking and hydrogen always seem to be in the news. Toyota Motor North America’s hydrogen headquarters is hitting major fueling milestones as it prepares commercial fuel cell trucks for the road.</p>
+<p>Working with the U.S. Department of Energy’s National Laboratory of the Rockies, Toyota demonstrated high-flow fueling that fills heavy-duty trucks in about 8 minutes with a range of up to 450 miles, matching modern diesel turnaround times.</p>
+<p>Toyota also installed two mobile hydrogen fuelers at its largest United States parts distribution facility in California ahead of a planned permanent station, with production Toyota-powered trucks slated to hit commercial routes in 2027.</p>
+<p>Next, in low-altitude aviation, a research team at China’s Dalian University of Technology developed the country’s first 20-kilogram-class hydrogen-powered unmanned helicopter.</p>
+<p>The team built two versions: a pure hydrogen fuel cell model that stays airborne for up to 3 hours and a hydrogen-lithium hybrid model offering one and a half hours of flight, a huge jump over conventional lithium battery drones of the same weight class, which typically max out at around 30 minutes.</p>
+<p>After passing strong-wind offshore cruise tests, the aircraft is aimed at urban inspections, offshore operations, and mountain surveys.</p>
+<p>And now, our headline story. Estonian fuel cell maker PowerUP Energy Technologies has teamed up with Italian marine hydrogen specialist H2Boat to replace noisy, polluting diesel generators on yachts and commercial vessels.</p>
+<p>Designed for yacht owners who want peaceful, zero-emission cruising without sacrificing onboard electricity, the system combines H2Boat’s onboard hydrogen production and space-saving metal hydride storage with PowerUP’s compact fuel cell generators, technology rooted in its collaboration with the European Space Agency.</p>
+<p>It delivers silent, vibration-free power and pure water as the only emission while giving shipyards looking to move beyond diesel a single turnkey package rather than forcing them to piece together components from separate vendors.</p>
+<p>From long-haul freight trucks and offshore unmanned helicopters to zero-emission power for yachts, every one of these applications depends on a reliable supply of affordable, clean hydrogen. That’s where NewHydrogen comes in.</p>
+<p>At NewHydrogen, our patent-pending ThermoLoop technology is being designed to use the simple and abundant feedstock of water alongside high-temperature heat from sources like nuclear, concentrated solar, or industrial waste heat to produce clean hydrogen at industrial scale.</p>
+<p>To learn more, head over to newhydrogen.com and watch our short explainer video and sign up for our newsletter.</p>
+<p>NewHydrogen is a publicly traded company trading under the symbol NEWH. Thank you so much for watching, and we’ll see you again next week.</p>
+TRANSCRIPT,
+    ],
+    [
         'title' => "December 14, 2026 - NewHydrogen News Commentary",
         'videoID' => "j9YpBugVOUc",
         'date' => "",
