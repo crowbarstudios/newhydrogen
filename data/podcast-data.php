@@ -1,6 +1,32 @@
 <?php
 $videos = [
     [
+        'title' => "December 28, 2026 - NewHydrogen News Commentary",
+        'videoID' => "mVvFIHsakUg",
+        'date' => "",
+        'category' => "news-commentary",
+        'slug' => "december-28-2026-newhydrogen-news-commentary",
+        "display" => true,
+        'transcript' => <<<'TRANSCRIPT'
+<p>40% more power from a V8 boat that burns hydrogen instead of gasoline. We’ve been keeping an eye on Yamaha’s hydrogen outboard and the latest numbers are in.</p>
+<p>Hi, I’m Steve Hill, CEO of NewHydrogen. That story and more in just a minute.</p>
+<p>At NewHydrogen, our mission is simple: to produce industrial-scale, cheap, clean hydrogen. If you’d like to follow our progress, please visit us at newhydrogen.com.</p>
+<p>Now to the news. First up, the big picture. The Hydrogen Council says more than 570 clean hydrogen projects around the world have now reached a committed stage. Together, they add up to more than $130 billion in investment and about 6.9 million tons of hydrogen per year.</p>
+<p>Here’s the part that stands out. About 90% of those projects are already under construction or operating and the reasons behind them are widening with governments looking to hydrogen for energy security and industrial growth, not just lower emissions.</p>
+<p>Next, steel in Australia. Greensteel Australia has teamed up with Envision Energy to look at a 400-megawatt hydrogen system for making low-carbon iron and steel in New South Wales. Greensteel is already planning an all-electric steel mill on the old BHP steelworks site in Newcastle.</p>
+<p>The next stage would go further upstream using hydrogen to turn iron ore into iron before it’s made into steel. A regional site is being assessed right now. As CEO Romany Ibrahim put it, “The next stage extends the value chain upstream into low-carbon ironmaking and steel production.”</p>
+<p>And now our headline story. Powerboat News just took a fresh look at where Yamaha’s hydrogen outboard stands today. It’s still a prototype built on Yamaha’s biggest engine, the 450-horsepower XTO Offshore. The engine’s a 5.6-liter V8 that burns hydrogen instead of gasoline with fuel injected straight into the cylinders.</p>
+<p>Yamaha built the engine. Roush designed the fuel system and Regulator Marine supplied a modified 26-foot boat. Three high-pressure tanks hold the hydrogen at 700 bar.</p>
+<p>Since its debut at the Miami Boat Show in 2024, the boat’s been through on-water trials in the United States and shows in Japan.</p>
+<p>The big news is power. Yamaha’s engineers say they’ve raised output by about 40% over the first version. A Yamaha executive said earlier this year that the technology has reached a considerably high level of completion.</p>
+<p>The company’s been looking at the 2030s for practical use. For boaters, that means keeping a familiar engine and the power they’re used to with hydrogen in the tank.</p>
+<p>From steel mills to boat docks and $130 billion in committed projects, demand for hydrogen just keeps growing. What it needs now is a steady supply of affordable, clean hydrogen. And that’s where NewHydrogen comes in.</p>
+<p>At NewHydrogen, our patent-pending ThermoLoop technology is being designed to use the simple and abundant feedstock of water alongside high-temperature heat from sources like nuclear, concentrated solar, or industrial waste heat to produce clean hydrogen at industrial scale.</p>
+<p>To learn more, head over to newhydrogen.com and watch our short explainer video and sign up for our newsletter.</p>
+<p>NewHydrogen’s a publicly traded company trading under the symbol NEWH. Thanks for watching and we’ll see you again next week.</p>
+TRANSCRIPT,
+    ],
+    [
         'title' => "December 14, 2026 - NewHydrogen News Commentary",
         'videoID' => "j9YpBugVOUc",
         'date' => "",
